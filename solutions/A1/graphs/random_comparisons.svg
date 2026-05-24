@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="82" y="28" font-family="Arial" font-size="22" font-weight="700">Посимвольные сравнения: random</text>
+<line x1="82" y1="548" x2="780" y2="548" stroke="#222"/>
+<line x1="82" y1="48" x2="82" y2="548" stroke="#222"/>
+<line x1="82" y1="48.0" x2="780" y2="48.0" stroke="#ddd"/>
+<text x="74" y="52.0" font-family="Arial" font-size="12" text-anchor="end">474660</text>
+<line x1="82" y1="148.0" x2="780" y2="148.0" stroke="#ddd"/>
+<text x="74" y="152.0" font-family="Arial" font-size="12" text-anchor="end">379728</text>
+<line x1="82" y1="248.0" x2="780" y2="248.0" stroke="#ddd"/>
+<text x="74" y="252.0" font-family="Arial" font-size="12" text-anchor="end">284796</text>
+<line x1="82" y1="348.0" x2="780" y2="348.0" stroke="#ddd"/>
+<text x="74" y="352.0" font-family="Arial" font-size="12" text-anchor="end">189864</text>
+<line x1="82" y1="448.0" x2="780" y2="448.0" stroke="#ddd"/>
+<text x="74" y="452.0" font-family="Arial" font-size="12" text-anchor="end">94932</text>
+<line x1="82" y1="548.0" x2="780" y2="548.0" stroke="#ddd"/>
+<text x="74" y="552.0" font-family="Arial" font-size="12" text-anchor="end">0</text>
+<line x1="82.0" y1="48" x2="82.0" y2="548" stroke="#eee"/>
+<text x="82.0" y="570" font-family="Arial" font-size="12" text-anchor="middle">0</text>
+<line x1="198.3" y1="48" x2="198.3" y2="548" stroke="#eee"/>
+<text x="198.3" y="570" font-family="Arial" font-size="12" text-anchor="middle">500</text>
+<line x1="314.7" y1="48" x2="314.7" y2="548" stroke="#eee"/>
+<text x="314.7" y="570" font-family="Arial" font-size="12" text-anchor="middle">1000</text>
+<line x1="431.0" y1="48" x2="431.0" y2="548" stroke="#eee"/>
+<text x="431.0" y="570" font-family="Arial" font-size="12" text-anchor="middle">1500</text>
+<line x1="547.3" y1="48" x2="547.3" y2="548" stroke="#eee"/>
+<text x="547.3" y="570" font-family="Arial" font-size="12" text-anchor="middle">2000</text>
+<line x1="663.7" y1="48" x2="663.7" y2="548" stroke="#eee"/>
+<text x="663.7" y="570" font-family="Arial" font-size="12" text-anchor="middle">2500</text>
+<line x1="780.0" y1="48" x2="780.0" y2="548" stroke="#eee"/>
+<text x="780.0" y="570" font-family="Arial" font-size="12" text-anchor="middle">3000</text>
+<polyline points="105.3,547.8 128.5,547.5 151.8,547.0 175.1,546.6 198.3,546.1 221.6,545.5 244.9,545.0 268.1,544.4 291.4,543.8 314.7,543.2 337.9,542.5 361.2,541.8 384.5,541.1 407.7,540.4 431.0,539.6 454.3,538.9 477.5,538.1 500.8,537.4 524.1,536.7 547.3,536.0 570.6,535.1 593.9,534.4 617.1,533.5 640.4,532.7 663.7,532.0 686.9,531.1 710.2,530.3 733.5,529.5 756.7,528.6 780.0,527.7" fill="none" stroke="#00838f" stroke-width="2"/>
+<circle cx="105.3" cy="547.8" r="2.5" fill="#00838f"/>
+<circle cx="221.6" cy="545.5" r="2.5" fill="#00838f"/>
+<circle cx="337.9" cy="542.5" r="2.5" fill="#00838f"/>
+<circle cx="454.3" cy="538.9" r="2.5" fill="#00838f"/>
+<circle cx="570.6" cy="535.1" r="2.5" fill="#00838f"/>
+<circle cx="686.9" cy="531.1" r="2.5" fill="#00838f"/>
+<line x1="808" y1="60" x2="832" y2="60" stroke="#00838f" stroke-width="3"/>
+<text x="840" y="64" font-family="Arial" font-size="14">MSDRadixQuickSort</text>
+<polyline points="105.3,547.8 128.5,547.6 151.8,547.4 175.1,547.1 198.3,546.9 221.6,546.7 244.9,546.4 268.1,546.2 291.4,546.0 314.7,545.7 337.9,545.5 361.2,545.2 384.5,545.0 407.7,544.7 431.0,544.5 454.3,544.2 477.5,544.0 500.8,543.7 524.1,543.4 547.3,543.2 570.6,542.9 593.9,542.6 617.1,542.4 640.4,542.1 663.7,541.8 686.9,541.5 710.2,541.2 733.5,540.9 756.7,540.7 780.0,540.4" fill="none" stroke="#ef6c00" stroke-width="2"/>
+<circle cx="105.3" cy="547.8" r="2.5" fill="#ef6c00"/>
+<circle cx="221.6" cy="546.7" r="2.5" fill="#ef6c00"/>
+<circle cx="337.9" cy="545.5" r="2.5" fill="#ef6c00"/>
+<circle cx="454.3" cy="544.2" r="2.5" fill="#ef6c00"/>
+<circle cx="570.6" cy="542.9" r="2.5" fill="#ef6c00"/>
+<circle cx="686.9" cy="541.5" r="2.5" fill="#ef6c00"/>
+<line x1="808" y1="84" x2="832" y2="84" stroke="#ef6c00" stroke-width="3"/>
+<text x="840" y="88" font-family="Arial" font-size="14">MSDRadixSort</text>
+<polyline points="105.3,547.4 128.5,546.4 151.8,545.4 175.1,544.2 198.3,542.9 221.6,541.6 244.9,540.2 268.1,538.8 291.4,537.3 314.7,535.8 337.9,534.3 361.2,532.7 384.5,531.1 407.7,529.5 431.0,527.9 454.3,526.2 477.5,524.5 500.8,522.8 524.1,521.1 547.3,519.4 570.6,517.6 593.9,515.9 617.1,514.1 640.4,512.3 663.7,510.4 686.9,508.6 710.2,506.8 733.5,504.9 756.7,503.1 780.0,501.2" fill="none" stroke="#1565c0" stroke-width="2"/>
+<circle cx="105.3" cy="547.4" r="2.5" fill="#1565c0"/>
+<circle cx="221.6" cy="541.6" r="2.5" fill="#1565c0"/>
+<circle cx="337.9" cy="534.3" r="2.5" fill="#1565c0"/>
+<circle cx="454.3" cy="526.2" r="2.5" fill="#1565c0"/>
+<circle cx="570.6" cy="517.6" r="2.5" fill="#1565c0"/>
+<circle cx="686.9" cy="508.6" r="2.5" fill="#1565c0"/>
+<line x1="808" y1="108" x2="832" y2="108" stroke="#1565c0" stroke-width="3"/>
+<text x="840" y="112" font-family="Arial" font-size="14">MergeSort</text>
+<polyline points="105.3,532.2 128.5,516.2 151.8,500.2 175.1,485.1 198.3,468.3 221.6,451.6 244.9,434.9 268.1,418.1 291.4,401.3 314.7,385.0 337.9,369.2 361.2,351.0 384.5,335.7 407.7,318.6 431.0,302.0 454.3,286.0 477.5,270.1 500.8,251.7 524.1,235.5 547.3,218.2 570.6,201.8 593.9,184.8 617.1,165.0 640.4,151.6 663.7,136.2 686.9,116.0 710.2,100.1 733.5,82.4 756.7,61.8 780.0,48.0" fill="none" stroke="#c62828" stroke-width="2"/>
+<circle cx="105.3" cy="532.2" r="2.5" fill="#c62828"/>
+<circle cx="221.6" cy="451.6" r="2.5" fill="#c62828"/>
+<circle cx="337.9" cy="369.2" r="2.5" fill="#c62828"/>
+<circle cx="454.3" cy="286.0" r="2.5" fill="#c62828"/>
+<circle cx="570.6" cy="201.8" r="2.5" fill="#c62828"/>
+<circle cx="686.9" cy="116.0" r="2.5" fill="#c62828"/>
+<line x1="808" y1="132" x2="832" y2="132" stroke="#c62828" stroke-width="3"/>
+<text x="840" y="136" font-family="Arial" font-size="14">QuickSort</text>
+<polyline points="105.3,547.5 128.5,546.8 151.8,546.0 175.1,545.2 198.3,544.3 221.6,543.4 244.9,542.5 268.1,541.6 291.4,540.6 314.7,539.7 337.9,538.7 361.2,537.8 384.5,536.7 407.7,535.7 431.0,534.7 454.3,533.7 477.5,532.6 500.8,531.6 524.1,530.6 547.3,529.5 570.6,528.4 593.9,527.4 617.1,526.3 640.4,525.2 663.7,524.1 686.9,523.0 710.2,521.9 733.5,520.8 756.7,519.7 780.0,518.6" fill="none" stroke="#6a1b9a" stroke-width="2"/>
+<circle cx="105.3" cy="547.5" r="2.5" fill="#6a1b9a"/>
+<circle cx="221.6" cy="543.4" r="2.5" fill="#6a1b9a"/>
+<circle cx="337.9" cy="538.7" r="2.5" fill="#6a1b9a"/>
+<circle cx="454.3" cy="533.7" r="2.5" fill="#6a1b9a"/>
+<circle cx="570.6" cy="528.4" r="2.5" fill="#6a1b9a"/>
+<circle cx="686.9" cy="523.0" r="2.5" fill="#6a1b9a"/>
+<line x1="808" y1="156" x2="832" y2="156" stroke="#6a1b9a" stroke-width="3"/>
+<text x="840" y="160" font-family="Arial" font-size="14">StringMergeSort</text>
+<polyline points="105.3,547.2 128.5,546.3 151.8,545.5 175.1,544.2 198.3,542.9 221.6,541.7 244.9,540.4 268.1,539.5 291.4,538.2 314.7,537.2 337.9,535.8 361.2,534.2 384.5,533.8 407.7,531.5 431.0,530.5 454.3,528.5 477.5,527.8 500.8,526.2 524.1,524.6 547.3,523.8 570.6,522.0 593.9,521.2 617.1,519.4 640.4,519.0 663.7,517.1 686.9,515.9 710.2,513.0 733.5,511.2 756.7,511.4 780.0,509.1" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<circle cx="105.3" cy="547.2" r="2.5" fill="#2e7d32"/>
+<circle cx="221.6" cy="541.7" r="2.5" fill="#2e7d32"/>
+<circle cx="337.9" cy="535.8" r="2.5" fill="#2e7d32"/>
+<circle cx="454.3" cy="528.5" r="2.5" fill="#2e7d32"/>
+<circle cx="570.6" cy="522.0" r="2.5" fill="#2e7d32"/>
+<circle cx="686.9" cy="515.9" r="2.5" fill="#2e7d32"/>
+<line x1="808" y1="180" x2="832" y2="180" stroke="#2e7d32" stroke-width="3"/>
+<text x="840" y="184" font-family="Arial" font-size="14">StringQuickSort</text>
+<text x="431.0" y="596" font-family="Arial" font-size="15" text-anchor="middle">Размер массива, n</text>
+<text x="18" y="298.0" font-family="Arial" font-size="15" transform="rotate(-90 18,298.0)" text-anchor="middle">Посимвольные сравнения</text>
+</svg>
